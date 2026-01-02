@@ -1,8 +1,19 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  reactCompiler: true,
+  
+  reactCompiler: true, // Mengaktifkan React Compiler
+  
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'image.tmdb.org',
+        port: '',
+        pathname: '/**', // Mengizinkan semua path gambar dari TMDB
+      },
+    ],
+  },
 };
 
 export default nextConfig;
